@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Agent Drop — Zabbix Install Kit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans+Thai:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="atmosphere" aria-hidden="true">
+    <div class="mesh"></div>
+    <svg class="signal" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <linearGradient id="wave" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#0f766e" stop-opacity="0" />
+          <stop offset="35%" stop-color="#0f766e" stop-opacity="0.55" />
+          <stop offset="70%" stop-color="#ea580c" stop-opacity="0.45" />
+          <stop offset="100%" stop-color="#ea580c" stop-opacity="0" />
+        </linearGradient>
+      </defs>
+      <path class="wave-a" d="M0,420 C180,300 320,540 500,420 S820,260 1200,400" fill="none" stroke="url(#wave)" stroke-width="2.5" />
+      <path class="wave-b" d="M0,480 C220,360 360,600 560,470 S860,320 1200,460" fill="none" stroke="url(#wave)" stroke-width="1.5" opacity="0.55" />
+      <path class="wave-c" d="M0,540 C200,480 400,620 620,520 S900,420 1200,520" fill="none" stroke="url(#wave)" stroke-width="1" opacity="0.35" />
+    </svg>
+  </div>
+
+  <header class="hero">
+    <p class="brand">Zabbix Agent Download</p>
+    <h1>ติดตั้ง Zabbix Agent</h1>
+    <p class="lede">ดาวน์โหลดตัวติดตั้งสำหรับเครื่อง Client</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="/files/install-agent-windows.bat" download>
+        <span class="btn-kicker">Windows</span>
+        <span class="btn-label">โหลด .bat</span>
+      </a>
+      <a class="btn btn-secondary" href="/files/install-agent-linux.sh" download>
+        <span class="btn-kicker">Linux</span>
+        <span class="btn-label">โหลด .sh</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel" aria-labelledby="packs-title">
+      <div class="panel-head">
+        <h2 id="packs-title">แพ็กเกจดาวน์โหลด</h2>
+        <p>เลือกตามระบบปฏิบัติการของเครื่องลูก หรือโหลดทั้งชุดเป็น ZIP</p>
+      </div>
+
+      <div class="downloads">
+        <a class="pack" href="/files/install-agent-windows.bat" download>
+          <div class="pack-top">
+            <span class="os">Windows</span>
+            <span class="ext">.bat</span>
+          </div>
+          <strong>Batch Installer</strong>
+          <p>ดับเบิลคลิกได้เลย — โหลด MSI จากเซิร์ฟเวอร์นี้ ติดตั้ง และเปิด firewall ให้</p>
+          <span class="pack-action">Download</span>
+        </a>
+
+        <a class="pack" href="/files/install-agent-linux.sh" download>
+          <div class="pack-top">
+            <span class="os">Linux</span>
+            <span class="ext">.sh</span>
+          </div>
+          <strong>Bash Installer</strong>
+          <p>รองรับ RHEL / Alma / Rocky / Debian / Ubuntu — ตั้งค่า Server ให้เรียบร้อย</p>
+          <span class="pack-action">Download</span>
+        </a>
+
+        <a class="pack pack-zip" href="/files/zabbix-agent-installers.zip" download>
+          <div class="pack-top">
+            <span class="os">All</span>
+            <span class="ext">.zip</span>
+          </div>
+          <strong>ทั้งชุด</strong>
+          <p>รวม .bat / .ps1 / .sh ไว้ในไฟล์เดียว ส่งต่อทีมได้สะดวก</p>
+          <span class="pack-action">Download ZIP</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="steps" aria-labelledby="steps-title">
+      <h2 id="steps-title">วิธีใช้หลังดาวน์โหลด</h2>
+      <ol>
+        <li>
+          <span class="step-num">01</span>
+          <div>
+            <strong>Windows</strong>
+            <p>ดับเบิลคลิก <code>install-agent-windows.bat</code> แล้วกด Yes เมื่อขึ้น UAC</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">02</span>
+          <div>
+            <strong>Linux</strong>
+            <code>sudo bash install-agent-linux.sh</code>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">03</span>
+          <div>
+            <strong>ใน Zabbix UI</strong>
+            <p>สร้าง Host ให้ Hostname ตรงกับเครื่องลูก แล้วผูก Template Agent</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <!-- <footer>
+    <p>Server เริ่มต้น <code id="server-hint">192.168.5.253</code> · UI <a href="http://192.168.5.253:3070" id="ui-link">:3070</a></p>
+  </footer> -->
+
+  <script src="app.js"></script>
+</body>
+</html>
