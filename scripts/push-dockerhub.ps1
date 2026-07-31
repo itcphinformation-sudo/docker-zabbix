@@ -5,7 +5,7 @@
 #   .\scripts\push-dockerhub.ps1
 
 $ErrorActionPreference = "Stop"
-$User = if ($env:DOCKERHUB_USER) { $env:DOCKERHUB_USER } else { "llmccartyll" }
+$User = if ($env:DOCKERHUB_USER) { $env:DOCKERHUB_USER } else { "informationcph" }
 $Tag = if ($env:IMAGE_TAG) { $env:IMAGE_TAG } else { "latest" }
 $Image = "${User}/zabbix-agent-portal:${Tag}"
 

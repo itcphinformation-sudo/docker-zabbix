@@ -5,7 +5,7 @@ Zabbix Server 7.0 + PostgreSQL + Web UI + Agent download portal
 - UI: `http://localhost:3070`
 - Agent portal: `http://localhost:3071`
 - GitHub: [`itcphinformation-sudo/docker-zabbix`](https://github.com/itcphinformation-sudo/docker-zabbix)
-- Docker Hub portal image: [`llmccartyll/zabbix-agent-portal`](https://hub.docker.com/r/llmccartyll/zabbix-agent-portal)
+- Docker Hub portal image: [`informationcph/zabbix-agent-portal`](https://hub.docker.com/r/informationcph/zabbix-agent-portal)
 
 ## Quick start
 
@@ -33,14 +33,14 @@ Build & push agent portal:
 
 ```powershell
 docker login
-$env:DOCKERHUB_USER="llmccartyll"
+$env:DOCKERHUB_USER="informationcph"
 .\scripts\push-dockerhub.ps1
 ```
 
 Pull only the portal image:
 
 ```powershell
-docker pull llmccartyll/zabbix-agent-portal:latest
+docker pull informationcph/zabbix-agent-portal:latest
 ```
 
 ## ติดตั้ง Agent บนเครื่องลูก

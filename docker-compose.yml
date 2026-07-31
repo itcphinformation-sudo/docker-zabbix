@@ -59,7 +59,7 @@ services:
       - zabbix-net
 
   agent-portal:
-    image: ${DOCKERHUB_USER:-llmccartyll}/zabbix-agent-portal:${IMAGE_TAG:-latest}
+    image: ${DOCKERHUB_USER:-informationcph}/zabbix-agent-portal:${IMAGE_TAG:-latest}
     build:
       context: ./portal
     container_name: zabbix-agent-portal
